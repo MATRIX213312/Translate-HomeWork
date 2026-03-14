@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Translate</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="card">
+      <h2>🌐 TranslateAI</h2>
+      <p class="subtitle">Created By Muhammad</p>
+
+      <div class="translator">
+        <!-- LEFT -->
+
+        <div class="panel">
+          <div class="panel-header">
+            <select id="fromLang">
+              <option value="ru">Russian</option>
+              <option value="en">English</option>
+              <option value="uz">Uzbek</option>
+              <option value="de">German</option>
+            </select>
+
+            <button id="speakInput">🔊</button>
+          </div>
+
+          <textarea id="inputText" placeholder="Введите текст..."></textarea>
+
+          <div class="panel-footer">
+            <span id="counter">0 / 5000</span>
+            <button id="clearBtn">✖</button>
+          </div>
+        </div>
+
+        <!-- SWAP -->
+
+        <button id="swapBtn" class="swap">⇄</button>
+
+        <!-- RIGHT -->
+
+        <div class="panel">
+          <div class="panel-header">
+            <select id="toLang">
+              <option value="en">English</option>
+              <option value="ru">Russian</option>
+              <option value="uz">Uzbek</option>
+              <option value="de">German</option>
+            </select>
+
+            <div>
+              <button id="speakOutput">🔊</button>
+              <button id="copyBtn">📋</button>
+            </div>
+          </div>
+
+          <textarea
+            id="outputText"
+            readonly
+            placeholder="Translation"
+          ></textarea>
+        </div>
+      </div>
+
+      <button id="translateBtn" class="translate">
+        🌍 Translate (Ctrl + Enter)
+      </button>
+
+      <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
